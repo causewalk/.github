@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Causewalk</title>
+  <rect width="512" height="512" rx="0" fill="#0E1621"/>
+  <path id="walk" d="M126 150 C 200 150, 196 262, 252 262 C 316 262, 320 370, 380 370"
+        fill="none" stroke="#2A3A4C" stroke-width="20" stroke-linecap="round"/>
+  <path d="M126 150 C 200 150, 196 262, 252 262 C 316 262, 320 370, 380 370"
+        fill="none" stroke="#5EEAD4" stroke-width="20" stroke-linecap="round" stroke-dasharray="0.1 40"/>
+  <circle cx="126" cy="150" r="36" fill="#0E1621" stroke="#5EEAD4" stroke-width="16"/>
+  <circle cx="252" cy="262" r="36" fill="#0E1621" stroke="#5EEAD4" stroke-width="16"/>
+  <circle cx="380" cy="370" r="66" fill="none" stroke="#F5A524" stroke-width="8" opacity="0.4"/>
+  <circle cx="380" cy="370" r="42" fill="#F5A524"/>
+</svg>
